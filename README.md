@@ -1,2 +1,5 @@
-# consultant-business-ali-16azar-1405
-برند شخصی مشاور کسب‌وکار — صفحه فارسی RTL
+# مشاور کسب‌وکار علی محمدی
+
+صفحه برند شخصی فارسی RTL.
+
+https://beig-rules.github.io/consultant-business-ali-16azar-1405/
